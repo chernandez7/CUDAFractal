@@ -6,7 +6,7 @@
 
 int main(int argc, char* argv[]) {
 	// Create window dimensions
-	const GLint WIDTH = 800, HEIGHT = 600;
+	const GLint WIDTH = 1920, HEIGHT = 1080;
 	
 	try {
 		// Setup Window

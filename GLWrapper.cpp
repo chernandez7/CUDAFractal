@@ -23,8 +23,8 @@ namespace GLWrapper {
 		glfwWindowHint(GLFW_OPENGL_FORWARD_COMPAT, GL_TRUE);
 		glfwWindowHint(GLFW_RESIZABLE, GL_FALSE);
 
-		//GLFWwindow* window = glfwCreateWindow(WIDTH, HEIGHT, "Sandbox", glfwGetPrimaryMonitor(), NULL);
-		GLFWwindow* window = glfwCreateWindow(width, height, title, NULL, NULL);
+		GLFWwindow* window = glfwCreateWindow(width, height, "Sandbox", glfwGetPrimaryMonitor(), NULL);
+		// GLFWwindow* window = glfwCreateWindow(width, height, title, NULL, NULL);
 		if (!window) {
 			std::cerr << "window == null" << std::endl;
 			glfwTerminate();
