@@ -1,16 +1,18 @@
 #include <stdio.h>
 #include <iostream>
 
+#include "GLWrapper.cpp"
 #include <GLFW/glfw3.h>
 
-#include "GLWrapper.cpp"
-
 int main(int argc, char* argv[]) {
+	// Create window dimensions
 	const GLint WIDTH = 800, HEIGHT = 600;
 	
 	try {
+		// Setup Window
 		GLFWwindow* window = GLWrapper::init(WIDTH, HEIGHT, "Sandbox");
 
+		// Main loop
 		while (!glfwWindowShouldClose(window))
 		{
 			// Check if any events have been activiated (key pressed, 
@@ -27,9 +29,10 @@ int main(int argc, char* argv[]) {
 
 			glfwSwapBuffers(window);
 		}
+
+	// Cleanup GL
 	GLWrapper::cleanup();
-	}
-	catch (const char* e) {
+	} catch (const char* e) {
 		std::cerr << e << std::endl;
 
 		return -1;

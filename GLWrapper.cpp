@@ -2,7 +2,6 @@
 
 #include <GL/glew.h>
 #include <GLFW/glfw3.h>
-#pragma comment(lib, "opengl32.lib")
 
 namespace GLWrapper {
 	static void glfwError(int id, const char* description)
@@ -10,7 +9,7 @@ namespace GLWrapper {
 		std::cout << description << std::endl;
 	}
 
-	static GLFWwindow* init(GLint width,GLint height,const char* title) {
+	 GLFWwindow* init(GLint width,GLint height,const char* title) {
 		glfwSetErrorCallback(&glfwError);
 
 		if (!glfwInit()) {
@@ -60,7 +59,7 @@ namespace GLWrapper {
 		return window;
 	}
 
-	static void cleanup() {
+	 void cleanup() {
 
 		// Terminate GLFW, clearing any resources allocated by GLFW. 
 		glfwTerminate();
