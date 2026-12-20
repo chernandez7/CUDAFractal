@@ -5,8 +5,8 @@ COMMON    ?=
 CXXFLAGS  ?= $(COMMON) $(DBG) -DGLEW_STATIC
 
 CUDA_HOME ?= "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v11.5"
-GLFW_HOME ?= D:/Chris/Repositories/fractals/Sandbox/Dependencies/GLFW
-GLEW_HOME ?= D:/Chris/Repositories/fractals/Sandbox/Dependencies/GLEW
+GLFW_HOME ?= path/to/GLFW
+GLEW_HOME ?= path/to/GLEW
 
 LIBS      ?= -I $(GLEW_HOME)/include -I $(GLFW_HOME)/include -I $(CUDA_HOME)/include
 INCLUDE   ?= $(CXXFLAGS) $(LIBS)
