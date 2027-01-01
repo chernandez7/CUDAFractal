@@ -366,3 +366,5 @@ FodyWeavers.xsd
 Dependencies/
 .vscode
 main.exe
+.DS_Store
+@eaDir/
